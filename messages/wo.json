@@ -1,0 +1,37 @@
+{
+    "Auth": {
+        "login": "Dugg",
+        "login_subtitle": "Duggal sa espace bu am kaaraange",
+        "email_mode": "Email",
+        "matricule_mode": "Matricule",
+        "identifier": "Tur",
+        "matricule": "Matricule",
+        "identifier_placeholder": "tur.sant",
+        "password": "Baatu jàll",
+        "forgot": "Fàtte nga sa baatu jàll?",
+        "identifier_format_error": "Jëfandikoo format tur.sant",
+        "matricule_format_error": "Matricule bi war na am ay nambar rekk",
+        "password_min_error": "6 araf yu gën a néew",
+        "invalid_credentials": "Duggal bi baaxul, jéemaatal.",
+
+        "back_to_login": "Delloo ci dugg",
+        "forgot_title": "Fàtte nga sa baatu jàll ?",
+        "forgot_subtitle": "Dugal sa imeel ngir jot ndigali yeesal baatu jàll",
+        "email": "Imeel",
+        "send_reset_link": "Yónnee lëkkalekaay yeesal baatu jàll",
+        "reset_email_sent": "Imeel yeesal bi wone, jéemaatal ci boox bu am",
+        "reset_title": "Tann sa baatu jàll",
+        "reset_subtitle": "Tann baatu jàll bu am kaaraange ngir duggal sa compte.",
+        "reset_button": "Feddali",
+        "password_strength_error": "War na am 8 araf, 1 majuscule, 1 chiffre ak 1 caractère spécial.",
+        "password_match_error": "Baatu jàll yi bokkul.",
+        "reset_success": "Baatu jàll soppi na. Dellu si duggal...",
+        "new_password": "Baatu jàll bu bees",
+        "confirm_password": "Jokkoo baatu jàll",
+
+        "password_rule_length": "War na am 8 araf",
+        "password_rule_uppercase": "War na am 1 majuscule",
+        "password_rule_number": "War na am 1 chiffre",
+        "password_rule_special": "War na am 1 caractère spécial"
+    }
+}

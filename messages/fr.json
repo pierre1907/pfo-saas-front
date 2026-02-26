@@ -1,0 +1,38 @@
+{
+    "Auth": {
+        "login": "Connexion",
+        "login_subtitle": "Accédez à votre espace sécurisé",
+        "matricule_mode": "Matricule",
+        "identifier": "Identifiant",
+        "matricule": "Matricule",
+        "identifier_placeholder": "prenom.nom",
+        "password": "Mot de passe",
+        "forgot": "Mot de passe oublié ?",
+        "identifier_format_error": "Format attendu : prenom.nom (ex: saint-pierre.kassi ou ibra.koundoul)",
+        "matricule_format_error": "Le matricule doit contenir uniquement des chiffres",
+        "password_min_error": "Minimum 6 caractères",
+        "invalid_credentials": "Identifiants incorrects, veuillez réessayer.",
+
+        "back_to_login": "Se connecter ?",
+        "forgot_title": "Mot de passe oublié ?",
+        "forgot_subtitle": "Entrez votre adresse email pour recevoir les instructions de réinitialisation",
+        "email": "Email",
+        "send_reset_link": "Envoyer le lien de réinitialisation",
+        "reset_email_sent": "Email de réinitialisation envoyé, veuillez vérifier votre boîte de réception.",
+
+        "reset_title": "Définir votre mot de passe",
+        "reset_subtitle": "Choisissez un mot de passe sécurisé pour accéder à votre compte.",
+        "reset_button": "Valider",
+        "password_strength_error": "Minimum 8 caractères, 1 majuscule, 1 chiffre et 1 caractère spécial.",
+        "password_match_error": "Les mots de passe ne correspondent pas.",
+        "reset_success": "Mot de passe défini avec succès. Redirection...",
+        "invalid_token": "Lien de réinitialisation invalide ou expiré.",
+        "new_password": "Nouveau mot de passe",
+        "confirm_password": "Confirmer le mot de passe",
+
+        "password_rule_length": "Minimum 8 caractères",
+        "password_rule_uppercase": "Au moins une majuscule",
+        "password_rule_number": "Au moins un chiffre",
+        "password_rule_special": "Au moins un caractère spécial"
+    }
+}
