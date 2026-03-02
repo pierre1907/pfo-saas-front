@@ -20,6 +20,9 @@ import {
 import { cn } from "@/lib/utils";
 import LanguageSelector from "@/components/shared/LanguageSelector";
 import { Locale } from "@/lib/locales";
+import Cookies from "js-cookie";
+import { useState, useEffect } from "react";
+import ThemeSwitcher from "./ThemeSwitcher";
 
 const mockUser = {
   nom: "Saint-Pierre Kassi",
@@ -41,6 +44,11 @@ export default function Navbar({
   pathname,
 }: Props) {
   const router = useRouter();
+  const [mounted, setMounted] = useState(false);
+
+  useEffect(() => {
+    setMounted(true);
+  }, []);
 
   const segments = pathname
     .replace(`/${locale}/dashboard`, "")
@@ -49,8 +57,16 @@ export default function Navbar({
 
   const handleLogout = () => {
     localStorage.removeItem("token");
+    localStorage.removeItem("user");
+    Cookies.remove("token");
     router.push(`/${locale}/login`);
   };
+
+  // 🔥 IMPORTANT
+  // Empêche Radix de SSR
+  if (!mounted) {
+    return null;
+  }
 
   return (
     <header
@@ -61,8 +77,6 @@ export default function Navbar({
     >
       {/* LEFT */}
       <div className="flex items-center gap-6">
-
-        {/* MOBILE MENU */}
         <button
           onClick={onMobileMenuToggle}
           className="lg:hidden text-gray-500"
@@ -70,7 +84,6 @@ export default function Navbar({
           <Menu size={20} />
         </button>
 
-        {/* LOGO */}
         <Link
           href={`/${locale}/dashboard`}
           className="flex items-center"
@@ -85,7 +98,6 @@ export default function Navbar({
           />
         </Link>
 
-        {/* BREADCRUMB */}
         <div className="flex items-center gap-2 text-sm">
           <Link
             href={`/${locale}/dashboard`}
@@ -109,13 +121,13 @@ export default function Navbar({
             </span>
           ))}
         </div>
-
       </div>
 
       {/* RIGHT */}
       <div className="flex items-center gap-4">
-
         <Bell size={18} className="text-gray-500" />
+
+        <ThemeSwitcher />
 
         <LanguageSelector locale={locale} />
 
@@ -130,7 +142,9 @@ export default function Navbar({
           </DropdownMenuTrigger>
 
           <DropdownMenuContent align="end">
-            <DropdownMenuItem>
+            <DropdownMenuItem 
+              onClick={() => router.push(`/${locale}/dashboard/profile`)}
+            >
               Mon profil
             </DropdownMenuItem>
 
@@ -145,7 +159,6 @@ export default function Navbar({
             </DropdownMenuItem>
           </DropdownMenuContent>
         </DropdownMenu>
-
       </div>
     </header>
   );

@@ -5,8 +5,8 @@ import { usePathname } from "next/navigation";
 import { X } from "lucide-react";
 import { cn } from "@/lib/utils";
 
-import Sidebar from "./Sidebar";
-import Navbar from "./Navbar";
+import Sidebar from "../../../components/shared/Sidebar";
+import Navbar from "../../../components/shared/Navbar";
 
 interface Props {
   children: React.ReactNode;

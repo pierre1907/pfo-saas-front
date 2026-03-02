@@ -32,7 +32,11 @@
         "password_rule_length": "War na am 8 araf",
         "password_rule_uppercase": "War na am 1 majuscule",
         "password_rule_number": "War na am 1 chiffre",
-        "password_rule_special": "War na am 1 caractère spécial"
+        "password_rule_special": "War na am 1 caractère spécial",
+
+        "loading": "Jëfandikoo...",
+        "invalid_credentials": "Xibaar yi baaxul.",
+        "generic_error": "Am na juumte."
     },
 
     "Dashboard": {

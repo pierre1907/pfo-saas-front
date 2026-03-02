@@ -4,7 +4,7 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { ChevronRight, Settings } from "lucide-react";
 import { cn } from "@/lib/utils";
-import { getNavItems } from "../config/nav-items";
+import { getNavItems } from "../../features/dashboard/config/nav-items";
 
 interface Props {
   collapsed: boolean;

@@ -1,5 +1,7 @@
 import { NextIntlClientProvider } from "next-intl";
 import { getMessages } from "next-intl/server";
+import { AuthProvider } from "@/features/auth/context/AuthContext";
+import ThemeProvider from "@/lib/theme/ThemeProvider";
 
 export default async function LocaleLayout(props: {
     children: React.ReactNode;
@@ -10,7 +12,11 @@ export default async function LocaleLayout(props: {
 
     return (
         <NextIntlClientProvider locale={locale} messages={messages}>
-            {props.children}
+            <AuthProvider>
+                <ThemeProvider>
+                    {props.children}
+                </ThemeProvider>
+            </AuthProvider>
         </NextIntlClientProvider>
     );
 }

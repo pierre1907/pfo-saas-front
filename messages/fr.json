@@ -33,7 +33,11 @@
         "password_rule_length": "Minimum 8 caractères",
         "password_rule_uppercase": "Au moins une majuscule",
         "password_rule_number": "Au moins un chiffre",
-        "password_rule_special": "Au moins un caractère spécial"
+        "password_rule_special": "Au moins un caractère spécial",
+
+        "loading": "Connexion...",
+        "invalid_credentials": "Identifiants incorrects. Veuillez réessayer.",
+        "generic_error": "Une erreur est survenue."
     },
 
     "Dashboard": {
