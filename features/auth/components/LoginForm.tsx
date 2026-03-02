@@ -61,11 +61,11 @@ export default function LoginPage() {
       localStorage.setItem("token", response.token);
 
       if (response.user.mustChangePassword) {
-        router.push("/fr/reset-password?token=init-token");
+        router.push(`/${locale}/reset-password?token=init-token`);
         return;
       }
 
-      router.push("/fr/dashboard");
+      router.push(`/${locale}/dashboard`);
 
     } catch (err: any) {
       if (err.message === "INVALID_CREDENTIALS") {

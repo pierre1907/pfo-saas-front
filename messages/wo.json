@@ -33,5 +33,40 @@
         "password_rule_uppercase": "War na am 1 majuscule",
         "password_rule_number": "War na am 1 chiffre",
         "password_rule_special": "War na am 1 caractère spécial"
+    },
+
+    "Dashboard": {
+        "title": "Tabloo",
+        "recent_activity": "Yëngu-yëngu yu mujj",
+        "loading": "Jëfandikoo...",
+
+        "alerts": {
+            "equipment_expired": "jumtukaay yu jeex warranty",
+            "licences_expiring": "licence yi dinañu jeex"
+        },
+
+        "kpi": {
+            "active_equipment": "Jumtukaay yi dox",
+            "licences": "Licence",
+            "documents": "Dokimaa GED",
+            "active_employees": "Jëfandikukat yi dox"
+        },
+
+        "sidebar": {
+            "dashboard": "Tabloo",
+            "parc_it": "Parc IT",
+            "licences": "Licence",
+            "ged": "GED",
+            "formulaires": "Njëg",
+            "rh": "SI-RH",
+            "settings": "Paramètres"
+        },
+
+        "activity": {
+            "title": "Yëngu-yëngu yu mujj",
+            "equipment_added": "Jumtukaay bu bees",
+            "licence_expired": "Licence bi dinañu jeex",
+            "request_validated": "Njëg bi fèddal"
+        }
     }
 }

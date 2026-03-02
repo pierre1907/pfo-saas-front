@@ -34,5 +34,40 @@
         "password_rule_uppercase": "Au moins une majuscule",
         "password_rule_number": "Au moins un chiffre",
         "password_rule_special": "Au moins un caractère spécial"
+    },
+
+    "Dashboard": {
+        "title": "Dashboard",
+        "recent_activity": "Activité récente",
+        "loading": "Chargement...",
+
+        "alerts": {
+            "equipment_expired": "équipements hors garantie",
+            "licences_expiring": "licences expirent bientôt"
+        },
+
+        "kpi": {
+            "active_equipment": "Équipements actifs",
+            "licences": "Licences",
+            "documents": "Documents GED",
+            "active_employees": "Employés actifs"
+        },
+
+        "sidebar": {
+            "dashboard": "Dashboard",
+            "parc_it": "Parc IT",
+            "licences": "Licences",
+            "ged": "GED",
+            "formulaires": "Demandes",
+            "rh": "SI-RH",
+            "settings": "Paramètres"
+        },
+
+        "activity": {
+            "title": "Activité récente",
+            "equipment_added": "Équipement ajouté",
+            "licence_expired": "Licence expirée",
+            "request_validated": "Demande validée"
+        }
     }
 }

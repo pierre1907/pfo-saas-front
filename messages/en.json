@@ -33,5 +33,39 @@
         "password_rule_uppercase": "At least one uppercase letter",
         "password_rule_number": "At least one number",
         "password_rule_special": "At least one special character"
-}
+    },
+    "Dashboard": {
+        "title": "Dashboard",
+        "recent_activity": "Recent activity",
+        "loading": "Loading...",
+
+        "alerts": {
+            "equipment_expired": "equipment out of warranty",
+            "licences_expiring": "licenses expiring soon"
+        },
+
+        "kpi": {
+            "active_equipment": "Active equipment",
+            "licences": "Licenses",
+            "documents": "GED documents",
+            "active_employees": "Active employees"
+        },
+
+        "sidebar": {
+            "dashboard": "Dashboard",
+            "parc_it": "IT Assets",
+            "licences": "Licenses",
+            "ged": "GED",
+            "formulaires": "Requests",
+            "rh": "HR System",
+            "settings": "Settings"
+        }, 
+
+        "activity": {
+            "title": "Recent activity",
+            "equipment_added": "Equipment added",
+            "licence_expired": "License expired",
+            "request_validated": "Request validated"
+        }
+    }
 }

@@ -3,6 +3,7 @@
 export type MockUser = {
     id: number;
     identifier: string; // email ou matricule
+    email?: string;
     password: string;
     role: "ADMIN" | "USER";
     mustChangePassword?: boolean;
@@ -11,13 +12,15 @@ export type MockUser = {
 const users: MockUser[] = [
     {
         id: 1,
-        identifier: "admin@pfoafrica-senegal.com",
-        password: "Admin123!",
+        identifier: "0001",
+        email: "admin.pfo@pfoafrica-senegal.com",
+        password: "Pfo@2026",
         role: "ADMIN"
     },
     {
         id: 4,
         identifier: "0049",
+        email: "saint-pierre.kassi@pfoafrica-senegal.com",
         password: "Pfo@2026",
         role: "ADMIN"
     },
